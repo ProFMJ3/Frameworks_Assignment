@@ -2,4 +2,7 @@ venv/
 data/metadata.csv
 **__pycache__/
 *.log
-*.tmp
+*.tmp# Environnements virtuels Python
+venv/
+env/
+.venv/
